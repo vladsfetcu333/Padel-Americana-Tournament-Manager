@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npm install:*)",
+      "Bash(npm -v)",
+      "Bash(timeout 5 node index.js)",
+      "Bash(npx vite:*)",
+      "Bash(node index.js)",
+      "Bash(node -e ':*)",
+      "Bash(taskkill //F //IM node.exe)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(node -e \"require\\('./node_modules/qrcode.react/lib/index.js'\\)\")",
+      "Bash(npx eslint *)",
+      "Bash(npm run *)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
